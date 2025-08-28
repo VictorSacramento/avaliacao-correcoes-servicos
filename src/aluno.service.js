@@ -3,7 +3,7 @@ const alunoModel = require("./aluno.model");
 function criarAluno(nome, email, cpf, dataNascimento, telefone) {
   // Validação: Nome é obrigatório
   if (!nome || nome.trim() === '') {
-    return "Erro: Nome é obrigatório!";
+    return "ERRO: Nome é obrigatório!";
   }
 
   // Validação: Email é obrigatório e deve ter formato válido
@@ -13,7 +13,7 @@ function criarAluno(nome, email, cpf, dataNascimento, telefone) {
 
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   if (!emailRegex.test(email)) {
-    return "Erro: Email deve ter um formato válido!";
+    return "ERRO: Email deve ter um formato válido!";
   }
 
   // Validação: CPF é obrigatório

@@ -48,7 +48,7 @@ function buscarCursoPorCategoria(categoria) {
 
 function buscarCursoPorCargaHoraria(cargaHoraria) {
   if (!cargaHoraria || cargaHoraria <= 0) {
-    return "Erro: Carga horária deve ser um número positivo para busca";
+    return "ERRO: Carga horária deve ser um numero positivo para busca";
   }
 
   return cursoModel.buscarCursoPorCargaHoraria(cargaHoraria);

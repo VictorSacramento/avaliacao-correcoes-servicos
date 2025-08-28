@@ -37,7 +37,7 @@ describe("Testes Unitários do AlunoService", () => {
     );
 
     expect(typeof resultado).toBe("string");
-    expect(resultado).toBe("Erro: Nome é obrigatório!");
+    expect(resultado).toBe("ERRO: Nome é obrigatório!");
   });
 
   test("deve falhar ao criar aluno com email inválido", () => {
@@ -53,7 +53,7 @@ describe("Testes Unitários do AlunoService", () => {
     );
 
     expect(typeof resultado).toBe("string");
-    expect(resultado).toBe("Erro: Email deve ter um formato válido!");
+    expect(resultado).toBe("ERRO: Email deve ter um formato válido!");
   });
 
   test("deve falhar ao criar aluno com CPF inválido", () => {
